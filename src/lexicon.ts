@@ -1754,7 +1754,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "now"
   },
   {
-    "word": "lanzh",
+    "word": "lorzh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "formerly / of old / previously"
@@ -1874,7 +1874,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "enough"
   },
   {
-    "word": "penzh",
+    "word": "pyezh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "well"
@@ -1904,7 +1904,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "willingly"
   },
   {
-    "word": "phinzh",
+    "word": "sozh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "finally / at last"
@@ -1988,10 +1988,10 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "always"
   },
   {
-    "word": "qhenzh",
+    "word": "khezh",
     "cat": "Modificative",
     "pos": "Adverb",
-    "eng": "when?"
+    "eng": "when? / at what time"
   },
   {
     "word": "qherzh",
@@ -2018,13 +2018,13 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "never"
   },
   {
-    "word": "sanzh",
+    "word": "smazh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "so / so much (intensity) / to such an extent"
   },
   {
-    "word": "senzh",
+    "word": "tozh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "at the same time"
@@ -2090,7 +2090,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "also / too / as... (as)"
   },
   {
-    "word": "tanzh",
+    "word": "tilzh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "as much / so much (quantity)"
@@ -2108,7 +2108,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "rather"
   },
   {
-    "word": "tenzh",
+    "word": "thazh",
     "cat": "Modificative",
     "pos": "Adverb",
     "eng": "then / at that time"

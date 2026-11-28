@@ -1,6 +1,6 @@
 {
   "name": "kalob-spell",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Kalob spellchecker, morphological validator, and Fuse-powered autocomplete library",
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
