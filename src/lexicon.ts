@@ -2624,13 +2624,13 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Electricity / lightning"
   },
   {
-    "word": "thabd",
+    "word": "shoz",
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Shoe / footwear"
   },
   {
-    "word": "shabg",
+    "word": "somb",
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Hat / headgear"
@@ -3122,7 +3122,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Frog / toad / amphibian"
   },
   {
-    "word": "rebd",
+    "word": "plaz",
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Snake / serpent / reptile"
@@ -4322,7 +4322,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "6 / Six"
   },
   {
-    "word": "sebd",
+    "word": "yed",
     "cat": "Noun/Number",
     "pos": "Numeral",
     "eng": "7 / Seven"
