@@ -1,0 +1,52 @@
+{
+  "name": "kalob-spell",
+  "version": "1.0.0",
+  "description": "Kalob spellchecker, morphological validator, and Fuse-powered autocomplete library",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./lexicon": {
+      "types": "./dist/types/lexicon.d.ts",
+      "import": "./dist/esm/lexicon.js",
+      "require": "./dist/cjs/lexicon.js"
+    },
+    "./codemirror": {
+      "types": "./dist/types/codemirror.d.ts",
+      "import": "./dist/esm/codemirror.js",
+      "require": "./dist/cjs/codemirror.js"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "lexicon": [
+        "dist/types/lexicon.d.ts"
+      ],
+      "codemirror": [
+        "dist/types/codemirror.d.ts"
+      ]
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && tsc -p tsconfig.types.json && node scripts/finalize-dist.mjs",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.5"
+  }
+}
