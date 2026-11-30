@@ -4856,6 +4856,12 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Fruit / result"
   },
   {
+    "word": "moz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Moss / bryophyte / lichen"
+  },
+  {
     "word": "svnd",
     "cat": "Noun/Number",
     "pos": "Noun",
