@@ -91,6 +91,23 @@ const SUFFIX_CATEGORIES = new Set([
   'Shared Suffix',
 ]);
 
+const COMMON_SUFFIX_WORDS = new Set(commonSuffixes.map((s) => s.suffix.toLowerCase()));
+
+function resolveSuffixFilter(root: { isNumber: boolean; isBaseTeen: boolean }): {
+  categories: string[];
+  excludeOverlappingNumberSuffixes: boolean;
+} {
+  if (root.isNumber) {
+    const categories = ['Number Suffix', 'Shared Suffix', 'Primary Ending'];
+    if (root.isBaseTeen) categories.push('Base Number Suffix');
+    return { categories, excludeOverlappingNumberSuffixes: false };
+  }
+  return {
+    categories: ['Suffix', 'Number Suffix', 'Shared Suffix', 'Primary Ending'],
+    excludeOverlappingNumberSuffixes: true,
+  };
+}
+
 export function buildUnifiedLexicon(
   customWords: readonly CustomWordInput[] = []
 ): KalobLexiconEntry[] {
@@ -415,6 +432,7 @@ export class KalobSpell {
     let searchTerm = textToParse.substring(parsedLength);
     let fromPos = word.from + parsedLength;
     let categoryFilter: string[] | null = null;
+    let excludeOverlappingNumberSuffixes = false;
 
     const r1 = getBestRoot(textToParse.substring(parsedLength));
 
@@ -428,10 +446,9 @@ export class KalobSpell {
           if (r2.root) {
             const afterRoot2Length = parsedLength + r2.root.length;
             if (afterRoot2Length < textToParse.length) {
-              categoryFilter = r2.isNumber
-                ? ['Number Suffix', 'Shared Suffix', 'Primary Ending']
-                : ['Suffix', 'Shared Suffix', 'Primary Ending'];
-              if (r2.isBaseTeen) categoryFilter.push('Base Number Suffix');
+              const filter = resolveSuffixFilter(r2);
+              categoryFilter = filter.categories;
+              excludeOverlappingNumberSuffixes = filter.excludeOverlappingNumberSuffixes;
               searchTerm = textToParse.substring(afterRoot2Length);
               fromPos = word.from + afterRoot2Length;
             } else {
@@ -445,10 +462,9 @@ export class KalobSpell {
             fromPos = word.from + parsedLength;
           }
         } else {
-          categoryFilter = r1.isNumber
-            ? ['Number Suffix', 'Shared Suffix', 'Primary Ending']
-            : ['Suffix', 'Shared Suffix', 'Primary Ending'];
-          if (r1.isBaseTeen) categoryFilter.push('Base Number Suffix');
+          const filter = resolveSuffixFilter(r1);
+          categoryFilter = filter.categories;
+          excludeOverlappingNumberSuffixes = filter.excludeOverlappingNumberSuffixes;
           searchTerm = textToParse.substring(parsedLength);
           fromPos = word.from + parsedLength;
         }
@@ -457,7 +473,17 @@ export class KalobSpell {
 
     let results = this.cachedFuse!.search(searchTerm);
     if (categoryFilter) {
-      results = results.filter((r) => categoryFilter!.includes(r.item.cat));
+      results = results.filter((r) => {
+        if (!categoryFilter!.includes(r.item.cat)) return false;
+        if (
+          excludeOverlappingNumberSuffixes &&
+          r.item.cat === 'Number Suffix' &&
+          COMMON_SUFFIX_WORDS.has(r.item.word.toLowerCase())
+        ) {
+          return false;
+        }
+        return true;
+      });
     }
 
     return {
@@ -488,6 +514,7 @@ export class KalobSpell {
     if (!primary && !stripped) return null;
     if (!primary) return stripped;
     if (!stripped) return primary;
+    if (primary.options.length === 0 && stripped.options.length > 0) return stripped;
 
     const seen = new Set(primary.options.map((o) => `${o.from}:${o.label}:${o.cat ?? ''}`));
     const mergedOptions = [...primary.options];

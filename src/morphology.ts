@@ -160,9 +160,17 @@ export const allRoots: Set<string> = new Set([
   ...directionalConnectives.map((c) => c.word.toLowerCase()),
 ]);
 
-export const suffixesArray: string[] = commonSuffixes
+export const commonSuffixesArray: string[] = commonSuffixes
   .map((s) => s.suffix.toLowerCase())
   .sort((a, b) => b.length - a.length);
+
+export const numberSuffixesArray: string[] = numberSuffixDefinitions
+  .map((s) => s.suffix.toLowerCase())
+  .sort((a, b) => b.length - a.length);
+
+export const suffixesArray: string[] = Array.from(
+  new Set([...commonSuffixesArray, ...numberSuffixesArray])
+).sort((a, b) => b.length - a.length);
 
 const nonZeroDigit = 'phwn|tvbh|threz|qad|phabh|sigz|sebd|khogd|nobh';
 const digit = `ling|${nonZeroDigit}`;
@@ -175,7 +183,7 @@ const multiplier = `(?:${hundredBase}|${tenBase}|${digit})`;
 const myoBlock = `(?:${multiplier})?myo(?:n|${multiplier})`;
 const numberEntity = `(?:${myoBlock}|${multiplier})`;
 
-const numberSuffixPattern = `(?:am|idh|oz|om|erl|old|in|ag|od)`;
+const numberSuffixPattern = `(?:${numberSuffixesArray.join('|')})`;
 const nounPattern = `(?:${strictNounRootsArray.join('|')})`;
 const suffixPattern = `(?:${suffixesArray.join('|')})`;
 

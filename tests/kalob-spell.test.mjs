@@ -76,6 +76,27 @@ test('spellchecking validates roots, letter names, compounds, numbers, and capit
   assert.deepEqual(lintKalobText('notakalobword', { enabled: false }), []);
 });
 
+test('nouns support numerical suffixes with optional prefixes, endings, and compounds', () => {
+  assert.equal(checkSpelling('iprojhidh'), true);
+  assert.equal(checkSpelling('ipozdidh'), true);
+  assert.deepEqual(lintKalobText('iprojhidh tag'), []);
+  assert.deepEqual(lintKalobText('ipozdidh ren'), []);
+
+  for (const suffix of ['am', 'idh', 'oz', 'om', 'erl', 'old']) {
+    assert.equal(checkSpelling(`projh${suffix}`), true, `expected projh${suffix} to be valid`);
+    assert.equal(checkSpelling(`ipozd${suffix}`), true, `expected ipozd${suffix} to be valid`);
+  }
+
+  assert.equal(checkSpelling('iprojhidhu'), true);
+  assert.equal(checkSpelling('iprojhidhij'), true);
+  assert.equal(checkSpelling('ipozdidhezh'), true);
+  assert.equal(checkSpelling('projhidho'), true);
+  assert.equal(checkSpelling('taguprojhidh'), true);
+  assert.equal(checkSpelling('iprojhidhutag'), true);
+  assert.equal(checkSpelling('projhambidh'), true);
+  assert.equal(checkSpelling('iprojhidhxyz'), false);
+});
+
 test('custom compound words / ignored words work via constructor, methods, getter, and localStorage', () => {
   const spell = createKalobSpell({
     customWords: [{ word: 'mycustomword', eng: 'test compound', cat: 'Compound', pos: 'Noun' }],
@@ -219,9 +240,31 @@ test('Fuse autocomplete handles roots, vowel prefixes, compounds, and suffix fil
   assert.ok(withSuffix.options.some((o) => o.label === 'ald'));
   assert.ok(
     withSuffix.options.every((o) =>
-      ['Suffix', 'Shared Suffix', 'Primary Ending'].includes(o.cat ?? '')
+      ['Suffix', 'Number Suffix', 'Shared Suffix', 'Primary Ending'].includes(o.cat ?? '')
     )
   );
+
+  // Numerical suffix after noun root (direct, prefixed, and in compound)
+  const nounOrdinal = spell.completeAt('projhi');
+  assert.ok(nounOrdinal);
+  assert.equal(nounOrdinal.from, 5);
+  assert.ok(nounOrdinal.options.some((o) => o.label === 'idh' && o.cat === 'Number Suffix'));
+
+  const prefixedOrdinal = spell.complete('iprojhi');
+  assert.ok(prefixedOrdinal);
+  assert.equal(prefixedOrdinal.from, 6);
+  assert.ok(prefixedOrdinal.options.some((o) => o.label === 'idh' && o.cat === 'Number Suffix'));
+
+  const compoundOrdinal = spell.completeAt('tagupozdi');
+  assert.ok(compoundOrdinal);
+  assert.equal(compoundOrdinal.from, 8);
+  assert.ok(compoundOrdinal.options.some((o) => o.label === 'idh' && o.cat === 'Number Suffix'));
+
+  // Overlapping suffixes (in, ag, od) should use noun Suffix meaning without duplicating Number Suffix
+  const nounIn = spell.completeAt('renin');
+  assert.ok(nounIn);
+  assert.equal(nounIn.options.filter((o) => o.label === 'in').length, 1);
+  assert.equal(nounIn.options.find((o) => o.label === 'in')?.cat, 'Suffix');
 
   // Compound second noun after 'u'
   const secondNounPrefix = `${noun.word}u${noun.word.slice(0, 2)}`;
@@ -241,6 +284,9 @@ test('Fuse autocomplete handles roots, vowel prefixes, compounds, and suffix fil
       )
     )
   );
+  const numIn = spell.completeAt('phwnin');
+  assert.ok(numIn);
+  assert.equal(numIn.options.find((o) => o.label === 'in')?.cat, 'Number Suffix');
 });
 
 test('suggestCorrections and search work for non-CodeMirror editors like chwktela', () => {
@@ -299,6 +345,18 @@ test('CodeMirror adapters work without runtime @codemirror imports', () => {
   });
   assert.ok(prefixCompletion);
   assert.equal(prefixCompletion.from, 11);
+
+  const prefixedOrdinalCompletion = prefixSource({
+    explicit: false,
+    pos: 7,
+    matchBefore: (re) =>
+      re.source === "[A-Za-z']*"
+        ? { from: 0, to: 7, text: 'iprojhi' }
+        : null,
+  });
+  assert.ok(prefixedOrdinalCompletion);
+  assert.equal(prefixedOrdinalCompletion.from, 6);
+  assert.ok(prefixedOrdinalCompletion.options.some((o) => o.label === 'idh'));
 
   const directCompletion = createCodeMirrorAutocomplete(spell)({
     explicit: false,
