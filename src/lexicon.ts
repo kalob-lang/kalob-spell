@@ -6733,7 +6733,7 @@ export const commonSuffixes: KalobSuffixEntry[] = [
     "desc": "name of science (-logy, -ics, -graphy)"
   },
   {
-    "suffix": "ib",
+    "suffix": "vb",
     "name": "Instrument",
     "desc": "instrument (-er, -or, -ment, -ary, -cle)"
   },
