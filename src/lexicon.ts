@@ -6258,13 +6258,19 @@ export const lexiconData: KalobLexiconEntry[] = [
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Fierce / ferocious / brutal / savage / terrible"
-},
+  },
+  {
+    "word": "teb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Belt / ribbon / strip / tape"
+  },
   {
     "word": "karbh",
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Carbon / coal"
-},
+  },
   {
     "word": "syom",
     "cat": "Noun/Number",
