@@ -3500,6 +3500,12 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Clumsy / awkward / dull / uncoordinated"
   },
   {
+    "word": "cim",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Label / tag / tab / tally slip / physical metadata token"
+  },
+  {
     "word": "ren",
     "cat": "Noun/Number",
     "pos": "Noun",
