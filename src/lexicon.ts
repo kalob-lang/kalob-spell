@@ -3506,6 +3506,12 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Label / tag / tab / tally slip / physical metadata token"
   },
   {
+    "word": "phlag",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Flag / banner / pennant"
+  },
+  {
     "word": "ren",
     "cat": "Noun/Number",
     "pos": "Noun",
