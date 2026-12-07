@@ -4379,7 +4379,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "phragd",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To divide / separate / fraction / portion / second"
+    "eng": "To divide / separate / fraction / portion"
   },
   {
     "word": "skwnd",
