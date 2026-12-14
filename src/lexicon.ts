@@ -2279,7 +2279,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "ced",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Justice / righteousness / meaning"
+    "eng": "Justice / fairness / principled duty / teleological meaning"
   },
   {
     "word": "nem",
@@ -2339,7 +2339,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "chwng",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Order / tidy / sequence / whole"
+    "eng": "Order / tidy / sequence / intact structural unity"
   },
   {
     "word": "nwng",
@@ -2783,7 +2783,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "stejh",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Platform / stage / table / console"
+    "eng": "Platform / stage / pedestal / console"
   },
   {
     "word": "skrib",
@@ -3161,7 +3161,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "segd",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Insect / bug / worm"
+    "eng": "Insect / bug / arthropod"
   },
   {
     "word": "margh",
@@ -3365,7 +3365,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "phreg",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To smell / fragrance"
+    "eng": "To smell / aroma / fragrance"
   },
   {
     "word": "ponz",
@@ -3377,7 +3377,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "koldh",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To follow / to obey / to submit"
+    "eng": "To comply / to obey / to submit"
   },
   {
     "word": "mand",
@@ -3725,7 +3725,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "poz",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To rest / leisure / to pause"
+    "eng": "To rest / leisure / to recover (mentally) / to take a break"
   },
   {
     "word": "phezd",
@@ -3863,7 +3863,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "khyvgh",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Laugh / smile / joy"
+    "eng": "Laugh / smile / physical facial or vocal expression of mirth"
   },
   {
     "word": "khizn",
@@ -4235,7 +4235,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "phin",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To finish / to conclude / complete / chronological exhaustion"
+    "eng": "To finish / to conclude / to complete / chronological exhaustion"
   },
   {
     "word": "swgz",
@@ -4499,7 +4499,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "sirg",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Circle / round / circular / complete"
+    "eng": "Circle / round / circular"
   },
   {
     "word": "klob",
@@ -4517,7 +4517,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "regd",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Square / rectangular / direction / side"
+    "eng": "Square / rectangular / right-angled quadrilateral"
   },
   {
     "word": "korn",
@@ -4583,7 +4583,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "strong",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Iron / strong (inflexible) / unyielding / rigid material"
+    "eng": "Iron / strong (durable) / unyielding / rigid material"
   },
   {
     "word": "chin",
@@ -4607,7 +4607,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "krvzd",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Crystal / glass / clear / radiant"
+    "eng": "Crystal / glass / crystalline solid / radiant"
   },
   {
     "word": "shid",
@@ -4619,7 +4619,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "slib",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Oil / grease / petroleum / slippery"
+    "eng": "Oil / liquid lipid / petroleum / slippery"
   },
   {
     "word": "twzd",
@@ -4661,7 +4661,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "spez",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Empty / void / space / air\t"
+    "eng": "Empty / vacuum / void / unoccupied space"
   },
   {
     "word": "terdh",
@@ -4895,7 +4895,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "phlabh",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Taste / flavor / odor / smell"
+    "eng": "To taste / flavor / palate"
   },
   {
     "word": "milg",
@@ -4925,7 +4925,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "ped",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Egg / ovoid"
+    "eng": "Egg / biological ovum / ovoid reproductive shell"
   },
   {
     "word": "sald",
@@ -4997,7 +4997,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "kriz",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Fat / grease / thick paste"
+    "eng": "Fat / solid biological lipid / grease / tallow / thick paste"
   },
   {
     "word": "sting",
@@ -5087,7 +5087,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "slan",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To strike / to beat / to break"
+    "eng": "To strike / to hit / to beat"
   },
   {
     "word": "phaz",
@@ -5327,7 +5327,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "phold",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "To break / to fold\t"
+    "eng": "To fold / to bend sharply / to snap (at a crease)"
   },
   {
     "word": "sheng",
@@ -5429,7 +5429,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "seg",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Dry / desiccated / empty"
+    "eng": "Dry / desiccated / zero moisture"
   },
   {
     "word": "shob",
@@ -5963,7 +5963,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "shlan",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Table / desk / elevated operational plane"
+    "eng": "Table / desk / elevated operational furniture"
   },
   {
     "word": "shez",
@@ -6023,7 +6023,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "word": "shlan",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Table / desk / elevated operational plane"
+    "eng": "Table / desk / elevated operational furniture"
   },
   {
     "word": "shez",
@@ -6360,6 +6360,420 @@ export const lexiconData: KalobLexiconEntry[] = [
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Phosphorus / reactive light-emitting non-metal"
+  },
+  {
+    "word": "lozg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To stimulate / to trigger / active physical or psychological stimulus"
+  },
+  {
+    "word": "phywzd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Busy / occupied / system operating at maximum capacity"
+  },
+  {
+    "word": "kyam",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Humble / modest / deliberate minimization of ego"
+  },
+  {
+    "word": "snwz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To resemble / to seem / sensory appearance / passive pattern match"
+  },
+  {
+    "word": "pild",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To pray / ritual supplication / spiritual broadcast / earnest entreaty"
+  },
+  {
+    "word": "syoz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Lazy / kinetic reluctance / psychological inertia"
+  },
+  {
+    "word": "lyenjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Cheek / lateral biological pairwise surface"
+  },
+  {
+    "word": "sloz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To vent / to discharge / to exhaust / outward ejection of waste or fluid"
+  },
+  {
+    "word": "thyazd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Dimension / axis / structural vector (e.g., 2D, 3D)"
+  },
+  {
+    "word": "qin",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Eternal / forever / perpetual / absolute chronological persistence"
+  },
+  {
+    "word": "trold",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Magic / supernatural / arcane physics / reality override"
+  },
+  {
+    "word": "khedh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Honor / glory / prestige / social elevation / flourishing"
+  },
+  {
+    "word": "pvnjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Particle / discrete fundamental unit / microscopic building block"
+  },
+  {
+    "word": "sogd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "General / overall / total / summary / chief aggregation"
+  },
+  {
+    "word": "spywn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Bridge / suspended structural span over a gap"
+  },
+  {
+    "word": "redh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Row / horizontal sequence / X-axis array / line of discrete items"
+  },
+  {
+    "word": "stalb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Column / vertical sequence / Y-axis array / vertical file"
+  },
+  {
+    "word": "kvdh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Mushroom / macroscopic fleshy fungus / toadstool"
+  },
+  {
+    "word": "syagh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Menu / List / Catalogue"
+  },
+  {
+    "word": "nazg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Crisp / brittle / crunchy / fragile / yielding to force by shattering"
+  },
+  {
+    "word": "mwm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Tuber / starchy subterranean crop / underground biological storage node"
+  },
+  {
+    "word": "yagh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Enemy / Foe / Rival / Hostile / Antagonistic"
+  },
+  {
+    "word": "qhwg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To whistle / to hiss / high-frequency aerodynamic acoustic emission"
+  },
+  {
+    "word": "khozn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To growl / to grunt / to roar / low-frequency biological acoustic emission"
+  },
+  {
+    "word": "samb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To welcome / to greet / proactive interception"
+  },
+  {
+    "word": "skrvdh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Parade / procession"
+  },
+  {
+    "word": "qhib",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Peak / roof / ceiling / apex / vertical maximum boundary"
+  },
+  {
+    "word": "smorg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Sandwich / to press from both sides / layered retention"
+  },
+  {
+    "word": "srazg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Sample / specimen / template / representative fraction / example"
+  },
+  {
+    "word": "shim",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To creak / to squeak / structural friction acoustic byproduct"
+  },
+  {
+    "word": "nabz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To click / to snap / sharp mechanical or percussive acoustic pulse"
+  },
+  {
+    "word": "twg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Cake / baked good / pastry / spongy processed starch matrix"
+  },
+  {
+    "word": "qhal",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Bow / tension-loaded curved projector / stored elastic energy"
+  },
+  {
+    "word": "skob",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Gun / rifle / spear / kinetic linear projector"
+  },
+  {
+    "word": "chwjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Curse / hex / spell / weaponized arcane incantation"
+  },
+  {
+    "word": "pyol",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To violate / to abuse / to offend / to trespass a strict boundary"
+  },
+  {
+    "word": "chalm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To steal / unauthorized extraction / covert asset acquisition"
+  },
+  {
+    "word": "yobh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Noodle / dough / malleable processed starch matrix"
+  },
+  {
+    "word": "parg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To steam / to evaporate / thermodynamic liquid-to-gas transition"
+  },
+  {
+    "word": "kizb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Stopper / fastener / peg / bolt / friction-based mechanical insert"
+  },
+  {
+    "word": "ridh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To ride / to sit astride"
+  },
+  {
+    "word": "skeb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To copy / to imitate / to simulate / model / to replicate"
+  },
+  {
+    "word": "khal",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Blemish / flaw / defect"
+  },
+  {
+    "word": "kwjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To refuse / to reject / to resist / to repel"
+  },
+  {
+    "word": "chezm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To roam / to wander / to tour / unstructured traversal"
+  },
+  {
+    "word": "kyom",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Arrogant / proud / haughty / disdainful"
+  },
+  {
+    "word": "srogh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Lock / to lock / secured mechanism / restricted access barrier"
+  },
+  {
+    "word": "qerdh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Rope / cord / thick tensile rigging / load-bearing braided line"
+  },
+  {
+    "word": "slard",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To freeze / to solidify / liquid-to-solid phase transition"
+  },
+  {
+    "word": "polm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Lung / respiratory organ / gas-exchange biological engine"
+  },
+  {
+    "word": "snab",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Pump / to pump / mechanical fluid or gas pressurizer"
+  },
+  {
+    "word": "shlagh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Tendon / sinew / muscle fiber / elastic biological cable"
+  },
+  {
+    "word": "myerdh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Feces / excrement / solid biological waste / manure"
+  },
+  {
+    "word": "kwnjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Urine / liquid biological waste"
+  },
+  {
+    "word": "kirg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Window / transparent structural interface / viewing portal"
+  },
+  {
+    "word": "kywnz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Slanted / inclined / diagonal / geometric slope / non-orthogonal axis"
+  },
+  {
+    "word": "khlebh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To pry / to lever / kinetic leverage / to lift via a fulcrum"
+  },
+  {
+    "word": "thyabh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Transparent / to penetrate / optical or physical transmission through a medium"
+  },
+  {
+    "word": "khazm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Elastic / to bounce / to rebound / spring recoil"
+  },
+  {
+    "word": "nald",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To pour / to decant / to invert a vessel to release contents"
+  },
+  {
+    "word": "strig",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To weave / to knit / to interlace fibers into a matrix"
+  },
+  {
+    "word": "ledh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To grind / to mill / to sharpen / controlled surface abrasion or polishing"
+  },
+  {
+    "word": "kholb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Hook / curved catch / mechanical snag or grappling clasp"
+  },
+  {
+    "word": "sal",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Chain / interlinked rigid loops / sequential structural linkage"
+  },
+  {
+    "word": "nalg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Hungry / caloric deficit / biological need for solid nutrition"
+  },
+  {
+    "word": "thibz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Thirsty / hydration deficit / biological need for fluid"
+  },
+  {
+    "word": "mozm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Season / annual climatic quarter / recurring environmental phase"
+  },
+  {
+    "word": "chvng",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Evidence / proof / to verify / to certify / witness testimony"
+  },
+  {
+    "word": "pidh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Vine / creeper / flexible botanical climber"
   },
   {
     "word": "w!",
