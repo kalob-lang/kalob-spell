@@ -7261,6 +7261,11 @@ export const commonSuffixes: KalobSuffixEntry[] = [
     "desc": "maker, manufacturer (-maker, -smith, -wright)"
   },
   {
+    "suffix": "ab",
+    "name": "Unit",
+    "desc": "unit of (meter, gram, joule)"
+  },
+  {
     "suffix": "ez",
     "name": "Inhabitant",
     "desc": "inhabitant of (-ian, -ese, -ite)"
