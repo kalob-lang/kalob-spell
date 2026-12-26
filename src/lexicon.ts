@@ -6776,6 +6776,180 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Vine / creeper / flexible botanical climber"
   },
   {
+    "word": "plajh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Cloak / cape / mantle / robe / loose draped outer garment"
+  },
+  {
+    "word": "til",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Wax / low-melting hydrophobic malleable solid"
+  },
+  {
+    "word": "tywn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Candle / torch / taper / portable flame-bearing illumination stick"
+  },
+  {
+    "word": "mel",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Honey / floral nectar / viscous natural saccharide syrup"
+  },
+  {
+    "word": "cang",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Fly / winged insect / airborne arthropod"
+  },
+  {
+    "word": "phvnd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To discover / to uncover / to find (something hidden or unknown) / epistemic revelation"
+  },
+  {
+    "word": "storjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Torsion / to twist / torque / to wring"
+  },
+  {
+    "word": "pwng",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Taut / tense / tight"
+  },
+  {
+    "word": "tarm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Slack / loose / relaxed"
+  },
+  {
+    "word": "smid",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To leak / to seep / unintended breach escape"
+  },
+  {
+    "word": "slad",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To soak / to immerse / liquid saturation"
+  },
+  {
+    "word": "chilg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Ceramic / fired clay / pottery / porcelain"
+  },
+  {
+    "word": "tinjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To dye / to stain / to contaminate / to infect"
+  },
+  {
+    "word": "chod",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To chase / to pursue / to hunt / to track"
+  },
+  {
+    "word": "kharb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To flee / to escape / to run away"
+  },
+  {
+    "word": "thabh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To bury / to inter / to submerge under mass"
+  },
+  {
+    "word": "nam",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To chew / to masticate"
+  },
+  {
+    "word": "nyel",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To swallow / to engulf / to annex"
+  },
+  {
+    "word": "preg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To imprint / to stamp / to print / physical impression"
+  },
+  {
+    "word": "phorn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Furnace / stove / kiln / hearth / reactor"
+  },
+  {
+    "word": "prol",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Pot / pan / cauldron / thermal cooking vessel"
+  },
+  {
+    "word": "lezn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Stairs / ladder / stepped vertical ascent"
+  },
+  {
+    "word": "phrol",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Lamp / lantern / stationary or electric light fixture"
+  },
+  {
+    "word": "phrad",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To deceive / to lie / fraud / deliberate falsification"
+  },
+  {
+    "word": "khvzg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To judge / to adjudicate / to differentiate"
+  },
+  {
+    "word": "qhwn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Marriage / matrimony / legal domestic union"
+  },
+  {
+    "word": "thel",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Tax / tariff / tribute / mandatory state levy"
+  },
+  {
+    "word": "cvzn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Sudden / abrupt / discontinuous"
+  },
+  {
+    "word": "trijh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Gradual / incremental / progressive"
+  },
+  {
     "word": "w!",
     "cat": "Interjection",
     "pos": "Interjection",
