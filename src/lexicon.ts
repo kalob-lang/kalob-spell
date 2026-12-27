@@ -6950,6 +6950,276 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Gradual / incremental / progressive"
   },
   {
+    "word": "qwjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Armor / carapace / protective outer shell / fingernail or plate covering"
+  },
+  {
+    "word": "khywn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Shield / buckler / portable kinetic deflection barrier"
+  },
+  {
+    "word": "stril",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Projectile / munition / bullet / arrow / missile / launched payload"
+  },
+  {
+    "word": "kirbh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Axe / hatchet / wedged chopping and cleaving tool"
+  },
+  {
+    "word": "cvjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Hammer / mallet / weighted bludgeoning impact head"
+  },
+  {
+    "word": "shizm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Trap / pitfall / snare / to sink into or collapse inward"
+  },
+  {
+    "word": "snob",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Stealth / invisible / covert / latent / undetectable to perception"
+  },
+  {
+    "word": "srab",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Illusion / mirage / phantom / sensory hallucination"
+  },
+  {
+    "word": "skvm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Paralyzed / petrified (frozen in place) / deadlocked / seized up / immobilized"
+  },
+  {
+    "word": "shleb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Blind / zero visual input / optical impairment"
+  },
+  {
+    "word": "nanjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Deaf / zero auditory input / acoustic impairment"
+  },
+  {
+    "word": "skrobh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Treasure / precious gem / prized relic / high-value artifact"
+  },
+  {
+    "word": "kozg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Tower / spire / tall isolated vertical structure"
+  },
+  {
+    "word": "shloz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Fortress / castle / keep / fortified defensive stronghold"
+  },
+  {
+    "word": "khram",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Altar / ceremonial dais / forum / ritual platform"
+  },
+  {
+    "word": "nard",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Die / dice / polyhedral physical randomizer"
+  },
+  {
+    "word": "sord",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To exit / to go out / egress / outward emergence from a boundary"
+  },
+  {
+    "word": "razb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To sink / to submerge / negative buoyancy / sedimentation"
+  },
+  {
+    "word": "sojh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To converge / to gather (at a point) / to accrete / focal concentration"
+  },
+  {
+    "word": "tharbh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Temporary / provisional / transient / brief interim"
+  },
+  {
+    "word": "shizg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Mute / voiceless / silent / zero vocal output"
+  },
+  {
+    "word": "korb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Convex / protruding / raised relief / outward bulge"
+  },
+  {
+    "word": "kilz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Concave / recessed / indented / inward hollow"
+  },
+  {
+    "word": "rold",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To roll / to tumble / rotational translation"
+  },
+  {
+    "word": "phizm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To plug / to clog / stopper / to stuff or seal a breach"
+  },
+  {
+    "word": "sprim",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To squeeze / to pinch / to extrude / radial compression"
+  },
+  {
+    "word": "lazjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Sticky / adhesive / viscous / surface adhesion"
+  },
+  {
+    "word": "trelg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Disk / plate / platter / flat circular plane"
+  },
+  {
+    "word": "thragz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Chest / thorax / breast / anterior upper torso"
+  },
+  {
+    "word": "throd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Sweat / perspiration / thermal skin secretion"
+  },
+  {
+    "word": "tharb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Claw / talon / paw / hooked predatory appendage"
+  },
+  {
+    "word": "rog",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Scale / overlapping dermal plate (fish or reptile)"
+  },
+  {
+    "word": "prigz",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Swelling / lump / edema / localized tissue inflation"
+  },
+  {
+    "word": "shigd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Itch / tickle / cutaneous irritation reflex"
+  },
+  {
+    "word": "cholb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Cliff / precipice / sheer vertical rock drop"
+  },
+  {
+    "word": "sparg",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To kick / high-force lower-limb strike"
+  },
+  {
+    "word": "sron",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To sweep / to scan / broad surface clearing or sensor sweep"
+  },
+  {
+    "word": "chog",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To carve / to sculpt / to engrave / subtractive 3D shaping"
+  },
+  {
+    "word": "klog",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Bell / clock / chime / resonant timepiece or acoustic marker"
+  },
+  {
+    "word": "serm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Oath / vow / to swear / binding solemn pledge"
+  },
+  {
+    "word": "prib",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Profit / benefit / net gain / advantageous yield"
+  },
+  {
+    "word": "perd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Loss / attrition / wear / net systemic reduction"
+  },
+  {
+    "word": "prezm",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To guess / to hypothesize / to estimate / unverified inference"
+  },
+  {
+    "word": "phvd",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Playing card / domino / game tile / rigid signboard / plaque / badge / brand"
+  },
+  {
+    "word": "phranjh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Pattern / stripe / grain / texture lines / to tattoo"
+  },
+  {
     "word": "w!",
     "cat": "Interjection",
     "pos": "Interjection",
