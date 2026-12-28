@@ -7220,6 +7220,12 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Pattern / stripe / grain / texture lines / to tattoo"
   },
   {
+    "word": "mvn",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Previous / prior / preceding / first (in time or order) / former"
+  },
+  {
     "word": "w!",
     "cat": "Interjection",
     "pos": "Interjection",
