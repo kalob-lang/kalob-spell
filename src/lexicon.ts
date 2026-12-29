@@ -1292,7 +1292,7 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "By"
   },
   {
-    "word": "po",
+    "word": "pyw",
     "cat": "Connective",
     "pos": "Preposition",
     "eng": "For (purpose)"
