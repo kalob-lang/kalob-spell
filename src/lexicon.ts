@@ -4952,10 +4952,10 @@ export const lexiconData: KalobLexiconEntry[] = [
     "eng": "Wheat / barley / grain-based food (bread root)"
   },
   {
-    "word": "pherm",
+    "word": "nyol",
     "cat": "Noun/Number",
     "pos": "Noun",
-    "eng": "Alcohol / wine / liquor / fermented drink"
+    "eng": "Alcohol / liquor / distilled beverage"
   },
   {
     "word": "tard",
@@ -7224,6 +7224,54 @@ export const lexiconData: KalobLexiconEntry[] = [
     "cat": "Noun/Number",
     "pos": "Noun",
     "eng": "Previous / prior / preceding / first (in time or order) / former"
+  },
+  {
+    "word": "temb",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Block / cube / chunk / lump / ingot / discrete 3D solid mass"
+  },
+  {
+    "word": "kol",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Bottom / floor / base / underside / vertical minimum boundary"
+  },
+  {
+    "word": "kib",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Bucket / barrel / tub / vat / wide-mouth open cylindrical vessel"
+  },
+  {
+    "word": "syajh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Fence / railing / balustrade / pen / permeable linear barrier or UI bar"
+  },
+  {
+    "word": "qez",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Rail / track / guideway / fixed linear travel channel"
+  },
+  {
+    "word": "chadh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To crouch / to squat / lowered knee-bent posture"
+  },
+  {
+    "word": "khrabh",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "Shovel / spade / trowel / spatula / flat blade for undercutting and lifting layers"
+  },
+  {
+    "word": "chong",
+    "cat": "Noun/Number",
+    "pos": "Noun",
+    "eng": "To brew / to ferment / controlled biochemical steeping or alchemy"
   },
   {
     "word": "w!",
